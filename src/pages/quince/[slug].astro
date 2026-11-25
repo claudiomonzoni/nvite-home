@@ -618,7 +618,7 @@ const stringFechaConfirmacion = fechaConfirmacion.toLocaleDateString(
                 themeName={quince.data.theme.name}
                 whatsapp={quince.data.whatsapp}
                 dias_antes={15}
-                initialInvitado={dbInvitado}
+                initialInvitado={dbInvitado as any}
                 client:only="react"
                 labels={{
                   title: t("invitation.rsvp"),
