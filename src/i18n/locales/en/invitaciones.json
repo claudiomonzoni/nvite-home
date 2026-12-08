@@ -51,7 +51,7 @@
   "rsvp.howMany": "How many passes will you use?",
   "rsvp.assignedPasses": "Passes assigned: {pases} passes",
   "rsvp.selectPasses": "Select number of passes",
-  "rsvp.messageOptional": "Send us a greeting (optional):",
+  "rsvp.messageOptional": "We want you to enjoy without worries: if you have any allergies or special needs, please let us know in advance.",
   "rsvp.messagePlaceholder": "Write your message here...",
   "rsvp.btnConfirm": "Confirm Attendance",
   "rsvp.btnDecline": "I cannot attend",
